@@ -1468,7 +1468,13 @@
             <button onclick="sendCommand('FullShloka')" style="width:100%; height:48px; font-size:1.05em;">Full</button>
             <button onclick="handleNextShloka()" style="width:100%; height:48px; font-size:1.05em;">Next</button>
          </div>
-
+    <!-- ── Native Audio Player ───────────────────────────────── -->
+    <!-- src is set dynamically; controls allow manual scrubbing   -->
+    <audio id="audioPlayer"
+           controls
+           data-intro="Use these controls to play, pause, or scrub through the audio."
+           data-title="Audio Player">
+    </audio>
     <!-- ── Language Selection Checkboxes ─────────────────────── -->
     <!-- Toggling a language immediately re-fetches the current   -->
     <!-- shloka text in the new combination of languages.          -->
@@ -1480,13 +1486,7 @@
       </div>
     </div>
 
-    <!-- ── Native Audio Player ───────────────────────────────── -->
-    <!-- src is set dynamically; controls allow manual scrubbing   -->
-    <audio id="audioPlayer"
-           controls
-           data-intro="Use these controls to play, pause, or scrub through the audio."
-           data-title="Audio Player">
-    </audio>
+
 
     <!-- ── Shloka Text Display Panes ─────────────────────────── -->
     <!-- Both panes are populated simultaneously; only the one     -->
