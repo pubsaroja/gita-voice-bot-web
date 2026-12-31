@@ -1475,18 +1475,6 @@
            data-intro="Use these controls to play, pause, or scrub through the audio."
            data-title="Audio Player">
     </audio>
-    <!-- ── Language Selection Checkboxes ─────────────────────── -->
-    <!-- Toggling a language immediately re-fetches the current   -->
-    <!-- shloka text in the new combination of languages.          -->
-    <div style="max-width:600px; margin:0 auto; padding:0 10px; box-sizing:border-box;">
-      <div class="language-group">
-        <label><input type="checkbox" id="telugu"     checked> తెలుగు</label>
-        <label><input type="checkbox" id="devanagari">         देवनागरी</label>
-        <label><input type="checkbox" id="english">            English</label>
-      </div>
-    </div>
-
-
 
     <!-- ── Shloka Text Display Panes ─────────────────────────── -->
     <!-- Both panes are populated simultaneously; only the one     -->
@@ -1506,7 +1494,16 @@
       </div>
 
     </div><!-- /.textbox-container -->
-
+    <!-- ── Language Selection Checkboxes ─────────────────────── -->
+    <!-- Toggling a language immediately re-fetches the current   -->
+    <!-- shloka text in the new combination of languages.          -->
+    <div style="max-width:600px; margin:0 auto; padding:0 10px; box-sizing:border-box;">
+      <div class="language-group">
+        <label><input type="checkbox" id="telugu"     checked> తెలుగు</label>
+        <label><input type="checkbox" id="devanagari">         देवनागरी</label>
+        <label><input type="checkbox" id="english">            English</label>
+      </div>
+    </div>
     <!-- ── Action Buttons Row ────────────────────────────────── -->
     <div class="player-container"
          style="grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px;">
